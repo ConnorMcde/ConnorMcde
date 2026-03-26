@@ -1,4 +1,4 @@
-## Hi there 👋
+##Hi im Connor Mcdonald and this is my Github Portfolio
 
 <!--
 **ConnorMcde/ConnorMcde** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
